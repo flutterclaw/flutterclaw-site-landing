@@ -1,31 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-release="review">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — FlutterClaw</title>
-  <meta name="description" content="Privacy Policy for FlutterClaw, the OpenClaw gateway on your phone." />
-  <link rel="icon" href="../assets/logo.png" type="image/png" />
-  <link rel="stylesheet" href="../styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Privacy policy · FlutterClaw</title>
+  <meta name="description" content="What the website flutterclaw.ai collects, and why the app sends us nothing.">
+  <link rel="canonical" href="https://flutterclaw.ai/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flutterclaw.ai/privacy/">
+  <meta property="og:title" content="Privacy policy · FlutterClaw">
+  <meta property="og:description" content="What the website flutterclaw.ai collects, and why the app sends us nothing.">
+  <meta property="og:image" content="https://flutterclaw.ai/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icon-96.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/google-sans-flex.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=1">
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="/" class="logo-link" aria-label="FlutterClaw home">
-        <img src="../assets/logo.png" alt="FlutterClaw mascot" class="logo-img" width="48" height="48" />
-        <span class="logo-text">FlutterClaw</span>
-      </a>
-      <nav class="nav">
-        <a href="https://github.com/flutterclaw/flutterclaw" class="btn btn-ghost">GitHub</a>
-      </nav>
-    </div>
+<body class="plain">
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/mark.webp" alt="" width="40" height="40">FlutterClaw</a>
+    <nav aria-label="Main">
+      <a href="https://github.com/flutterclaw/flutterclaw">GitHub</a>
+      <a data-when="review" href="/beta/">Join the beta</a>
+      <a data-when="ios android live" href="/#get">Get the app</a>
+    </nav>
   </header>
 
-  <main>
-    <section class="privacy-page">
-      <div class="section-inner privacy-content">
-        <h1 class="section-title">Privacy Policy</h1>
-        <p class="privacy-updated">Last updated: March 24, 2026</p>
+  <main class="sheet">
+        <h1>Privacy Policy</h1>
+        <p class="lead">Last updated: December 30, 2026</p>
 
         <h2>Introduction</h2>
         <p>FlutterClaw ("we", "us", or "our") respects your privacy. This Privacy Policy explains how we collect, use, and protect information when you visit our website <strong>flutterclaw.ai</strong> (the "Site").</p>
@@ -34,8 +40,8 @@
         <p>We collect the following categories of information through the Site:</p>
 
         <h3>Android beta sign-up</h3>
-        <p>If you submit the form in our <strong>Android beta</strong> section, we collect the <strong>email address</strong> you enter (the Google account you use with the Play Store). We use it only to invite you to our beta on Google Play. We store sign-ups in <strong>Firestore</strong> (a database operated by Google as part of Firebase), using your email (normalized) so we keep at most one record per address. We do not use this list for general marketing unless we tell you otherwise and obtain any consent required by law.</p>
-        <p>Submitting the form is voluntary. If you change your mind, contact us via the <a href="https://github.com/flutterclaw/flutterclaw" target="_blank" rel="noopener">GitHub repository</a> and we will remove your email from our sign-up list where feasible (you may need to identify the email you submitted).</p>
+        <p>If you submit the form on our <a href="/beta/">beta page</a>, we collect the <strong>email address</strong> you enter (the Google account you use with the Play Store). We use it only to invite you to our beta on Google Play. We store sign-ups in <strong>Firestore</strong> (a database operated by Google as part of Firebase), using your email (normalized) so we keep at most one record per address. We do not use this list for general marketing unless we tell you otherwise and obtain any consent required by law.</p>
+        <p>Submitting the form is voluntary. If you change your mind, write to <a href="mailto:contact@flutterclaw.ai">contact@flutterclaw.ai</a> from that address and we will remove it from our sign-up list.</p>
 
         <h3>Anonymous usage analytics</h3>
         <p>We also collect anonymous usage analytics through <strong>Firebase Analytics</strong>, which may include:</p>
@@ -54,10 +60,10 @@
         </ul>
 
         <h2>Third-Party Services</h2>
-        <p>We use <strong>Firebase</strong> (Google), including <strong>Firebase Analytics</strong> and <strong>Cloud Firestore</strong>, to run analytics and store Android beta sign-ups. Google processes data according to its terms and privacy policies. For more detail, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security information</a>. Google Play’s own terms apply when you use the Play Store or accept a test invitation there.</p>
+        <p>We use <strong>Firebase</strong> (Google), including <strong>Firebase Analytics</strong> and <strong>Cloud Firestore</strong>, to run analytics and store Android beta sign-ups. Google processes data according to its terms and privacy policies. For more detail, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security information</a>. Google Play’s own terms apply when you use the Play Store or accept a test invitation there.</p>
 
         <h2>The FlutterClaw App</h2>
-        <p>FlutterClaw is an open-source application that runs entirely on your device. The app itself does not send any data to our servers. Any API keys, configuration, or personal data you enter in the app remain stored locally on your device. Third-party services you connect (such as LLM providers) are subject to their own privacy policies.</p>
+        <p>FlutterClaw is an open-source application that runs on your phone. It sends nothing to us. Your chats, settings and keys are stored on your phone. What an agent needs for its work goes to the AI provider you choose and to the services you connect, under their own privacy policies. The <a href="https://github.com/flutterclaw/flutterclaw/blob/master/docs/privacy.md">privacy page of the app</a> says in detail what stays on your phone, what leaves it, and who gets it.</p>
 
         <h2>Cookies</h2>
         <p>This Site may use cookies set by Firebase Analytics for usage tracking purposes. You can disable cookies through your browser settings at any time.</p>
@@ -72,37 +78,22 @@
         <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date.</p>
 
         <h2>Contact</h2>
-        <p>If you have questions about this Privacy Policy, you can reach us through our <a href="https://github.com/flutterclaw/flutterclaw" target="_blank" rel="noopener">GitHub repository</a>.</p>
-      </div>
-    </section>
-
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <a href="https://github.com/flutterclaw/flutterclaw" class="footer-link">GitHub</a>
-        <span class="footer-sep">&middot;</span>
-        <a href="https://openclaw.ai" class="footer-link" target="_blank" rel="noopener">OpenClaw</a>
-        <span class="footer-sep">&middot;</span>
-        <a href="/privacy" class="footer-link">Privacy</a>
-        <span class="footer-sep">&middot;</span>
-        <span class="footer-license">MIT</span>
-      </div>
-    </footer>
+        <p>If you have questions about this Privacy Policy, write to <a href="mailto:contact@flutterclaw.ai">contact@flutterclaw.ai</a>.</p>
   </main>
-  <!-- Firebase Analytics -->
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-analytics-compat.js"></script>
-  <script>
-    const firebaseConfig = {
-      apiKey: "AIzaSyAWXmRVCFNFQBqK4Z3ZGJKKQHbrc6C4yB8",
-      authDomain: "flutterclaw-c226e.firebaseapp.com",
-      projectId: "flutterclaw-c226e",
-      storageBucket: "flutterclaw-c226e.firebasestorage.app",
-      messagingSenderId: "161783475403",
-      appId: "1:161783475403:web:4c1e884c7ff5f71c51bf4e",
-      measurementId: "G-FPJVS11VK3"
-    };
-    firebase.initializeApp(firebaseConfig);
-    firebase.analytics();
-  </script>
+  <footer class="foot">
+    <nav aria-label="More">
+      <a href="https://github.com/flutterclaw/flutterclaw">GitHub</a>
+      <a href="https://github.com/flutterclaw/flutterclaw/blob/master/CHANGELOG.md">What’s new</a>
+      <a href="https://github.com/flutterclaw/flutterclaw/blob/master/docs/connect.md">Connect a client</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="mailto:contact@flutterclaw.ai">Contact</a>
+    </nav>
+    <p>Open source under the MIT license. An independent project, not affiliated with Hermes Agent or OpenClaw.</p>
+  </footer>
+  <script src="/stores.js"></script>
+  <script src="/site.js?v=1"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.7.0/firebase-analytics-compat.js"></script>
+  <script defer src="/analytics.js?v=1"></script>
 </body>
 </html>

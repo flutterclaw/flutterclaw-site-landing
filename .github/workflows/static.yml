@@ -33,11 +33,17 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      # Only what belongs to the site. The rest of the repository is not served.
+      - name: Collect the site
+        run: |
+          mkdir _site
+          cp -r index.html 404.html *.css stores.js site.js orb.js analytics.js assets beta privacy _site/
+          # Cloudflare keeps scripts for four hours. A new address with each version shows a change of stores.js at once.
+          find _site -name '*.html' -exec sed -i "s|/stores\.js\"|/stores.js?v=$GITHUB_SHA\"|" {} +
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: _site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

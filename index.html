@@ -1,342 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-release="review">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FlutterClaw — OpenClaw gateway on your phone</title>
-  <meta name="description" content="The OpenClaw gateway ported to mobile. Standalone AI assistant for Android and iOS: full runtime, channels, and agents on your device." />
-  <link rel="icon" href="assets/logo.png" type="image/png" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FlutterClaw: an AI agent that lives on your phone</title>
+  <meta name="description" content="FlutterClaw runs an AI agent on your phone, for iPhone and Android. It remembers, uses the phone’s tools, works at set times and asks before it acts.">
+  <link rel="canonical" href="https://flutterclaw.ai/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flutterclaw.ai/">
+  <meta property="og:title" content="FlutterClaw: an AI agent that lives on your phone">
+  <meta property="og:description" content="FlutterClaw runs an AI agent on your phone, for iPhone and Android. It remembers, uses the phone’s tools, works at set times and asks before it acts.">
+  <meta property="og:image" content="https://flutterclaw.ai/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icon-96.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/google-sans-flex.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=1">
+  <link rel="preload" href="/assets/shots/chat.webp" as="image" type="image/webp">
+  <script>
+    // Old links to the form of the beta.
+    if (location.hash === '#android-beta') location.replace('/beta/#android');
+  </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="#" class="logo-link" aria-label="FlutterClaw home">
-        <img src="assets/logo.png" alt="FlutterClaw mascot" class="logo-img" width="48" height="48" />
-        <span class="logo-text">FlutterClaw</span>
-      </a>
-      <nav class="nav">
-        <a href="#android-beta" class="nav-anchor">Android</a>
-        <a href="https://github.com/flutterclaw/flutterclaw" class="btn btn-ghost">GitHub</a>
-      </nav>
-    </div>
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/mark.webp" alt="" width="40" height="40">FlutterClaw</a>
+    <nav aria-label="Main">
+      <a href="https://github.com/flutterclaw/flutterclaw">GitHub</a>
+      <a data-when="review" href="/beta/">Join the beta</a>
+      <a data-when="ios android live" href="/#get">Get the app</a>
+    </nav>
   </header>
 
   <main>
     <section class="hero">
-      <div class="hero-inner">
-        <img src="assets/logo.png" alt="" class="hero-logo" width="120" height="120" />
-        <h1 class="hero-title">OpenClaw on your phone</h1>
-        <p class="hero-subtitle">
-          The OpenClaw gateway ported to mobile: it runs entirely on your device (Android and iOS).
-          Same gateway and agent as OpenClaw—not a thin client. The full runtime, channels,
-          tools, and agent orchestration run on the device.
-        </p>
-        <p class="hero-tagline">Standalone AI assistant for Android and iOS — the full OpenClaw gateway and agent runtime, running entirely on your phone.</p>
-        <div class="beta-join">
-          <div class="beta-join-badge">Beta</div>
-          <p class="beta-join-text">iOS via TestFlight. Android via Google Play — register the Google account you use on your phone.</p>
-          <div class="beta-join-buttons">
-            <a href="https://testflight.apple.com/join/C7JbGgdt" class="btn btn-primary" target="_blank" rel="noopener">Join on iOS</a>
-            <a href="#android-beta" class="btn btn-ghost">Join on Android</a>
-          </div>
-        </div>
-        <div class="hero-cta">
-          <a href="https://github.com/flutterclaw/flutterclaw" class="hero-github-link" target="_blank" rel="noopener">View on GitHub</a>
-        </div>
-        <p class="hero-based">Mobile port of the <a href="https://openclaw.ai" target="_blank" rel="noopener">OpenClaw</a> gateway. Not an official OpenClaw project.</p>
+      <p class="state">
+        <span data-when="review">Version 2 is in review at both stores</span>
+        <span data-when="ios">Version 2 is on the App Store, and soon on Google Play</span>
+        <span data-when="android">Version 2 is on Google Play, and soon on the App Store</span>
+        <span data-when="live">Version 2 is here</span>
+      </p>
+      <h1>An AI agent that lives on your phone</h1>
+      <p class="lead">It remembers, uses what your phone can do and works while you do something else. With the AI model you choose.</p>
+      <div class="stores">
+        <a class="store" data-store="ios" data-live="Download on the"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>In review</small> App Store</span></a>
+        <a class="store" data-store="android" data-live="Get it on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>In review</small> Google Play</span></a>
+      </div>
+      <p class="aside" data-when="review">Available soon. On Android you can <a href="/beta/">join the beta</a> now.</p>
+      <p class="aside" data-when="ios android live">Free and open source.</p>
+      <div class="sunrise">
+        <canvas class="orb" data-hue="wing" aria-hidden="true"></canvas>
+        <div class="phone"><img src="/assets/shots/chat.webp" width="786" height="1704" alt="A chat on an iPhone. The agent Molty has planned four days in Lisbon, with a table of the days and a file with the budget."></div>
       </div>
     </section>
 
-    <section class="closed-beta" id="android-beta" aria-labelledby="android-beta-title">
-      <div class="section-inner closed-beta-inner">
-        <h2 class="section-title" id="android-beta-title">Android beta</h2>
-        <p class="closed-beta-callout">
-          Two steps: register with the Google account you use on Play, wait until you’re approved as a tester, then complete the test opt-in in Google Play.
-        </p>
-        <p class="section-lead closed-beta-lead">
-          Closed testing on Google Play — we invite you when we can.
-        </p>
-        <div class="closed-beta-steps">
-          <div class="closed-beta-step">
-            <p class="closed-beta-step-heading"><span class="closed-beta-step-num">Step 1</span> Register</p>
-            <p class="closed-beta-step-desc">
-              Submit the same Google account you use in the Play Store. We’ll add you to the tester list when there’s capacity.
-            </p>
-            <form class="closed-beta-form" id="closed-beta-form" novalidate>
-              <div class="closed-beta-field">
-                <label class="closed-beta-label" for="closed-beta-email">Google account email</label>
-                <input
-                  class="closed-beta-input"
-                  type="email"
-                  id="closed-beta-email"
-                  name="email"
-                  autocomplete="email"
-                  inputmode="email"
-                  required
-                  maxlength="320"
-                  placeholder="you@gmail.com"
-                  aria-describedby="closed-beta-privacy-hint closed-beta-status"
-                />
-              </div>
-              <label class="closed-beta-consent">
-                <input type="checkbox" id="closed-beta-consent" name="consent" required />
-                <span>I agree to the processing of my email as described in the <a href="/privacy">Privacy Policy</a>.</span>
-              </label>
-              <button type="submit" class="btn btn-primary closed-beta-submit" id="closed-beta-submit">
-                Register for Android beta
-              </button>
-              <p class="closed-beta-hint" id="closed-beta-privacy-hint">
-                No confirmation email from this page. After you’re approved, use Step 2 with the same Google account.
-              </p>
-              <p class="closed-beta-status" id="closed-beta-status" role="status" aria-live="polite" aria-atomic="true"></p>
-            </form>
-          </div>
-          <div class="closed-beta-step closed-beta-step--highlight" aria-labelledby="closed-beta-step2-title">
-            <p class="closed-beta-step-heading" id="closed-beta-step2-title">
-              <span class="closed-beta-step-num">Step 2</span> Opt in on Google Play
-            </p>
-            <p class="closed-beta-step-desc">
-              Once you’re on the tester list, open the link below to accept the closed test and install or update the app.
-            </p>
-            <a
-              class="btn btn-primary closed-beta-optin-btn"
-              id="closed-beta-optin"
-              href="https://play.google.com/apps/testing/ai.flutterclaw.flutterclaw"
-              target="_blank"
-              rel="noopener"
-            >Join the test on Google Play</a>
-          </div>
-        </div>
+    <section class="scene">
+      <div class="phone"><img loading="lazy" src="/assets/shots/routine.webp" width="786" height="1704" alt="The routine Morning briefing, weekdays at 7:30. Its last result: 12 degrees and dry, two appointments, the first at 11."></div>
+      <div class="words">
+        <h2>Up before you are</h2>
+        <p>Every morning, every two hours, or when a page changes, a message comes or you arrive somewhere. Say it once, and the agent does it and tells you the result.</p>
       </div>
     </section>
 
-    <section class="screenshots" id="screenshots">
-      <div class="section-inner">
-        <h2 class="section-title">The app in action</h2>
-        <p class="section-lead">Chat, agents, channels, models, and ClawHub — all on your phone.</p>
-        <div class="screenshot-grid">
-          <figure class="screenshot-item">
-            <img src="assets/screenshot-chat.png" alt="FlutterClaw chat with Spark: daily step reminder configured" loading="lazy" />
-            <figcaption>Chat</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img src="assets/screenshot-channels.png" alt="Channels & Gateway: gateway status, Chat, Telegram, Discord" loading="lazy" />
-            <figcaption>Channels & Gateway</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img src="assets/screenshot-agents-expanded.png" alt="Agents: Spark, workspace files, active sessions" loading="lazy" />
-            <figcaption>Agents</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img src="assets/screenshot-agents-sessions.png" alt="Active sessions and workspace files" loading="lazy" />
-            <figcaption>Sessions</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img src="assets/screenshot-agents-skills.png" alt="Skills: web-search, memory-manager, file-manager, GIF" loading="lazy" />
-            <figcaption>Skills</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img src="assets/screenshot-clawhub.png" alt="ClawHub Skills: browse and install skills" loading="lazy" />
-            <figcaption>ClawHub Skills</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img src="assets/screenshot-add-model.png" alt="Add model: OpenRouter, OpenAI, Anthropic, Ollama, and more" loading="lazy" />
-            <figcaption>Add model</figcaption>
-          </figure>
-        </div>
+    <section class="scene flip">
+      <div class="phone"><img loading="lazy" src="/assets/shots/approval.webp" width="786" height="1704" alt="A card in the chat: Molty wants to send a message to Ana on WhatsApp, I’ll be there at 7. Shall I bring something? It can’t be undone. Buttons: Don’t allow, Allow once."></div>
+      <div class="words">
+        <h2>It asks before it acts</h2>
+        <p>What costs money, is private or cannot be undone waits for you, on a card that says exactly what is going to happen.</p>
       </div>
     </section>
 
-    <section class="features" id="features">
-      <div class="section-inner">
-        <h2 class="section-title">What FlutterClaw does</h2>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <h3>24/7 gateway on device</h3>
-            <p>Background service (Android foreground, iOS background). Same WebSocket protocol and config format as OpenClaw. Embedded localhost server for external tools.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Multi-provider LLM</h3>
-            <p>OpenAI, Anthropic, Groq, DeepSeek, Gemini, Zhipu, OpenRouter, Volcengine, Ollama, Qwen. OpenRouter stealth models (Healer Alpha, Hunter Alpha). Streaming responses and secure API key storage.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Agents & ClawHub</h3>
-            <p>Create, switch, and delete agents with isolated workspaces. Profiles with name, emoji, model, and system prompt. Subagents, cross-session messaging, and ClawHub skills.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Channels</h3>
-            <p>Telegram (long polling), Discord (WebSocket), built-in Chat. Per-channel DM policies and slash commands across adapters.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Device integration</h3>
-            <p>Health (steps, sleep, heart rate), camera, location, contacts, calendar, clipboard, notifications and reminders, background playback, iOS Shortcuts and Live Activities.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Scheduling</h3>
-            <p>Heartbeat for periodic tasks from HEARTBEAT.md. Cron (5-field expressions), intervals, and one-shot scheduled tasks.</p>
-          </article>
-        </div>
-      </div>
+    <section class="reach">
+      <h2 class="quiet">What it can use, if you allow it</h2>
+      <p>Calendar. Contacts. Reminders. Email. Location. Health. Camera. Notifications. A&nbsp;browser. A&nbsp;Linux of its&nbsp;own. <span>And on Android, your other&nbsp;apps.</span></p>
     </section>
 
-    <section class="quick-start" id="quick-start">
-      <div class="section-inner">
-        <h2 class="section-title">Quick Start</h2>
-        <p class="section-lead">Get the app running in three steps. No magic, just copy-paste.</p>
-        <div class="quick-start-cards">
-          <div class="quick-step">
-            <span class="quick-step-num" aria-hidden="true">1</span>
-            <h3 class="quick-step-title">Check Flutter</h3>
-            <p class="quick-step-desc">Install Flutter 3.22+ and run:</p>
-            <pre class="quick-step-code"><code>flutter doctor -v</code></pre>
-          </div>
-          <div class="quick-step">
-            <span class="quick-step-num" aria-hidden="true">2</span>
-            <h3 class="quick-step-title">Clone & go</h3>
-            <p class="quick-step-desc">Grab the repo and jump in:</p>
-            <pre class="quick-step-code"><code>git clone https://github.com/flutterclaw/flutterclaw.git
-cd flutterclaw</code></pre>
-          </div>
-          <div class="quick-step">
-            <span class="quick-step-num" aria-hidden="true">3</span>
-            <h3 class="quick-step-title">Run it</h3>
-            <p class="quick-step-desc">Install deps and launch (device or emulator):</p>
-            <pre class="quick-step-code"><code>flutter pub get
-flutter run</code></pre>
-          </div>
-        </div>
-        <p class="quick-start-cta">
-          <a href="https://github.com/flutterclaw/flutterclaw" class="btn btn-primary">Open on GitHub</a>
-        </p>
-      </div>
-    </section>
+    <div class="dusk" aria-hidden="true"></div>
 
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <a href="https://github.com/flutterclaw/flutterclaw" class="footer-link">GitHub</a>
-        <span class="footer-sep">·</span>
-        <a href="https://openclaw.ai" class="footer-link" target="_blank" rel="noopener">OpenClaw</a>
-        <span class="footer-sep">·</span>
-        <a href="/privacy" class="footer-link">Privacy</a>
-        <span class="footer-sep">·</span>
-        <span class="footer-license">MIT</span>
+    <div class="night">
+      <section class="talk">
+        <h2>Or just talk</h2>
+        <canvas class="orb speaking" data-hue="wing" aria-hidden="true"></canvas>
+        <p class="asked">When do I have to leave today?</p>
+        <p class="answer">Rain begins at four, so take the early train. Your meeting with Ines is at the station café anyway.</p>
+      </section>
+
+      <section class="sky">
+        <h2>Always within reach</h2>
+        <p class="lead">An old phone on a charger is enough to be the server of your agents. On an iPhone, open the app once after a restart or after you closed it.</p>
+        <div class="stars">
+          <svg class="lines" viewBox="0 0 1000 520" aria-hidden="true"><path d="M500 260C380 260 330 40 205 40"/><path d="M500 260C380 260 330 150 205 150"/><path d="M500 260C380 260 330 260 205 260"/><path d="M500 260C380 260 330 370 205 370"/><path d="M500 260C380 260 330 480 205 480"/><path d="M500 260C620 260 670 95 775 95"/><path d="M500 260C620 260 670 205 775 205"/><path d="M500 260C620 260 670 315 775 315"/><path d="M500 260C620 260 670 425 775 425"/></svg>
+          <ul class="left" aria-label="Messengers">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0q-.934 0-1.83.139l.17 1.111a11 11 0 0 1 3.32 0l.172-1.111A12 12 0 0 0 12 0M9.152.34A12 12 0 0 0 5.77 1.742l.584.961a10.8 10.8 0 0 1 3.066-1.27zm5.696 0-.268 1.094a10.8 10.8 0 0 1 3.066 1.27l.584-.962A12 12 0 0 0 14.848.34M12 2.25a9.75 9.75 0 0 0-8.539 14.459c.074.134.1.292.064.441l-1.013 4.338 4.338-1.013a.62.62 0 0 1 .441.064A9.7 9.7 0 0 0 12 21.75c5.385 0 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25m-7.092.068a12 12 0 0 0-2.59 2.59l.909.664a11 11 0 0 1 2.345-2.345zm14.184 0-.664.909a11 11 0 0 1 2.345 2.345l.909-.664a12 12 0 0 0-2.59-2.59M1.742 5.77A12 12 0 0 0 .34 9.152l1.094.268a10.8 10.8 0 0 1 1.269-3.066zm20.516 0-.961.584a10.8 10.8 0 0 1 1.27 3.066l1.093-.268a12 12 0 0 0-1.402-3.383M.138 10.168A12 12 0 0 0 0 12q0 .934.139 1.83l1.111-.17A11 11 0 0 1 1.125 12q0-.848.125-1.66zm23.723.002-1.111.17q.125.812.125 1.66c0 .848-.042 1.12-.125 1.66l1.111.172a12.1 12.1 0 0 0 0-3.662M1.434 14.58l-1.094.268a12 12 0 0 0 .96 2.591l-.265 1.14 1.096.255.36-1.539-.188-.365a10.8 10.8 0 0 1-.87-2.35m21.133 0a10.8 10.8 0 0 1-1.27 3.067l.962.584a12 12 0 0 0 1.402-3.383zm-1.793 3.848a11 11 0 0 1-2.345 2.345l.664.909a12 12 0 0 0 2.59-2.59zm-19.959 1.1L.357 21.48a1.8 1.8 0 0 0 2.162 2.161l1.954-.455-.256-1.095-1.953.455a.675.675 0 0 1-.81-.81l.454-1.954zm16.832 1.769a10.8 10.8 0 0 1-3.066 1.27l.268 1.093a12 12 0 0 0 3.382-1.402zm-10.94.213-1.54.36.256 1.095 1.139-.266c.814.415 1.683.74 2.591.961l.268-1.094a10.8 10.8 0 0 1-2.35-.869zm3.634 1.24-.172 1.111a12.1 12.1 0 0 0 3.662 0l-.17-1.111q-.812.125-1.66.125a11 11 0 0 1-1.66-.125"/></svg>Signal</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>Discord</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></svg>Slack</li>
+          </ul>
+          <div class="center"><canvas class="orb" data-hue="wing" aria-hidden="true"></canvas><p>Your phone</p></div>
+          <ul class="right" aria-label="Programs that connect to the phone">
+          <li>Hermes Desktop</li><li>Hermes TUI</li><li>OpenClaw Control UI</li><li>OpenClaw TUI</li>
+          </ul>
+        </div>
+        <div class="pair">
+          <p><strong>Write to it from your messengers.</strong> Somebody new gets an answer only after you let them in.</p>
+          <p><strong>Bring Hermes and OpenClaw.</strong> Their apps connect to your phone, and your servers appear in FlutterClaw beside its own chats.</p>
+        </div>
+      </section>
+
+      <section class="between">
+        <h2>Nobody in between</h2>
+        <p class="lead">No account with us, no server of ours, no telemetry in the app. Your chats stay on the phone and go to the AI provider you choose. <a href="https://github.com/flutterclaw/flutterclaw/blob/master/docs/privacy.md">What leaves your phone, and when</a></p>
+      </section>
+
+      <section class="get" id="get">
+        <img class="mascot" loading="lazy" src="/assets/mascot.webp" width="740" height="565" alt="The mascot of FlutterClaw, a red lobster with blue and violet wings">
+        <h2 data-when="review">Landing soon</h2>
+        <h2 data-when="ios android live">Take it with you</h2>
+        <div class="stores">
+        <a class="store" data-store="ios" data-live="Download on the"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>In review</small> App Store</span></a>
+        <a class="store" data-store="android" data-live="Get it on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>In review</small> Google Play</span></a>
       </div>
-    </footer>
+        <p class="aside" data-when="review">Both stores are looking at version 2. <a href="/beta/">Join the Android beta</a> or <a href="https://github.com/flutterclaw/flutterclaw">read the code</a> meanwhile.</p>
+        <p class="aside" data-when="ios">Google Play is still looking at it. <a href="/beta/#android">Join the beta for Android</a> meanwhile.</p>
+        <p class="aside" data-when="android">The App Store is still looking at it. Free and open source.</p>
+        <p class="aside" data-when="live">Free and open source. Your AI provider may charge you.</p>
+      </section>
+  <footer class="foot">
+    <nav aria-label="More">
+      <a href="https://github.com/flutterclaw/flutterclaw">GitHub</a>
+      <a href="https://github.com/flutterclaw/flutterclaw/blob/master/CHANGELOG.md">What’s new</a>
+      <a href="https://github.com/flutterclaw/flutterclaw/blob/master/docs/connect.md">Connect a client</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="mailto:contact@flutterclaw.ai">Contact</a>
+    </nav>
+    <p>Open source under the MIT license. An independent project, not affiliated with Hermes Agent or OpenClaw.</p>
+  </footer>
+    </div>
   </main>
-  <!-- Firebase -->
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-analytics-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
-  <script>
-    const firebaseConfig = {
-      apiKey: "AIzaSyAWXmRVCFNFQBqK4Z3ZGJKKQHbrc6C4yB8",
-      authDomain: "flutterclaw-c226e.firebaseapp.com",
-      projectId: "flutterclaw-c226e",
-      storageBucket: "flutterclaw-c226e.firebasestorage.app",
-      messagingSenderId: "161783475403",
-      appId: "1:161783475403:web:4c1e884c7ff5f71c51bf4e",
-      measurementId: "G-FPJVS11VK3"
-    };
-    firebase.initializeApp(firebaseConfig);
-    firebase.analytics();
-  </script>
-  <script>
-    (function () {
-      var form = document.getElementById('closed-beta-form');
-      if (!form) return;
-      var emailInput = document.getElementById('closed-beta-email');
-      var consent = document.getElementById('closed-beta-consent');
-      var submitBtn = document.getElementById('closed-beta-submit');
-      var statusEl = document.getElementById('closed-beta-status');
-      var db = firebase.firestore();
-      var collectionName = 'playClosedBetaSignups';
-
-      function setStatus(msg, isError) {
-        statusEl.textContent = msg || '';
-        statusEl.classList.toggle('closed-beta-status--error', !!isError);
-      }
-
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        setStatus('');
-        if (!form.reportValidity()) return;
-        var raw = emailInput.value.trim();
-        var normalized = raw.toLowerCase();
-        if (!consent.checked) return;
-        submitBtn.disabled = true;
-        try {
-          var docRef = db.collection(collectionName).doc(normalized);
-          await docRef.set({
-            email: normalized,
-            createdAt: firebase.firestore.FieldValue.serverTimestamp(),
-          });
-          setStatus('Thanks — you’re on the list. We’ll use this email for the Android beta only, as described in our Privacy Policy.');
-          form.reset();
-        } catch (err) {
-          console.error(err);
-          var code = err && err.code;
-          if (code === 'permission-denied') {
-            setStatus('This email is already registered.', true);
-          } else {
-            setStatus('Something went wrong. Please try again in a moment.', true);
-          }
-        } finally {
-          submitBtn.disabled = false;
-        }
-      });
-    })();
-  </script>
-  <script>
-    (function () {
-      document.addEventListener('click', function (e) {
-        var a = e.target.closest && e.target.closest('a[href="#android-beta"]');
-        if (!a) return;
-        window.setTimeout(function () {
-          var input = document.getElementById('closed-beta-email');
-          if (input) input.focus({ preventScroll: true });
-        }, 500);
-      });
-    })();
-  </script>
-  <script>
-    (function () {
-      var ua = navigator.userAgent || '';
-      if (!/Android/i.test(ua) || /Windows Phone/i.test(ua)) return;
-      var el = document.getElementById('android-beta');
-      if (!el) return;
-      window.requestAnimationFrame(function () {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        window.setTimeout(function () {
-          var input = document.getElementById('closed-beta-email');
-          if (input) input.focus({ preventScroll: true });
-        }, 450);
-      });
-    })();
-  </script>
-  <script>
-    (function () {
-      var playStoreDetails = 'https://play.google.com/store/apps/details?id=ai.flutterclaw.flutterclaw';
-      var playTestingWeb = 'https://play.google.com/apps/testing/ai.flutterclaw.flutterclaw';
-      function applyOptinLink() {
-        var el = document.getElementById('closed-beta-optin');
-        if (!el) return;
-        var ua = navigator.userAgent || '';
-        var isAndroid = /Android/i.test(ua) && !/Windows Phone/i.test(ua);
-        if (isAndroid) {
-          el.href = playStoreDetails;
-          el.setAttribute('aria-label', 'Open FlutterClaw in Google Play Store to join the test');
-        } else {
-          el.href = playTestingWeb;
-          el.setAttribute('aria-label', 'Open Google Play tester opt-in page for FlutterClaw');
-        }
-      }
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', applyOptinLink);
-      } else {
-        applyOptinLink();
-      }
-    })();
-  </script>
+  <script src="/stores.js"></script>
+  <script src="/site.js?v=1"></script>
+  <script src="/orb.js?v=1"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.7.0/firebase-analytics-compat.js"></script>
+  <script defer src="/analytics.js?v=1"></script>
 </body>
 </html>

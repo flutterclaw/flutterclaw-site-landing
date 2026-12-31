@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-release="review">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Join the beta of FlutterClaw</title>
+  <meta name="description" content="Try new versions of FlutterClaw early: the beta for iPhone and Android.">
+  <link rel="canonical" href="https://flutterclaw.ai/beta/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flutterclaw.ai/beta/">
+  <meta property="og:title" content="Join the beta of FlutterClaw">
+  <meta property="og:description" content="Try new versions of FlutterClaw early: the beta for iPhone and Android.">
+  <meta property="og:image" content="https://flutterclaw.ai/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icon-96.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/google-sans-flex.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=1">
+</head>
+<body class="plain">
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/mark.webp" alt="" width="40" height="40">FlutterClaw</a>
+    <nav aria-label="Main">
+      <a href="https://github.com/flutterclaw/flutterclaw">GitHub</a>
+      <a data-when="review" href="/beta/">Join the beta</a>
+      <a data-when="ios android live" href="/#get">Get the app</a>
+    </nav>
+  </header>
+
+  <main class="sheet">
+    <h1 data-when="review ios android">Join the beta</h1>
+    <p class="lead" data-when="review ios android">A beta can have faults. Make a backup in the app if something in it matters to you.</p>
+    <h1 data-when="live">The beta is over</h1>
+    <p class="lead" data-when="live">Version 2 is in the stores.</p>
+
+    <section data-when="review ios" id="android">
+      <h2>Android</h2>
+      <p>Tell us the Google account you use in the Play Store. We add you to the testers when there is room. We send no email, so try the link below after a few days: it opens once you have a place.</p>
+      <form id="beta-form">
+        <label for="beta-email">Email of your Google account</label>
+        <input type="email" id="beta-email" autocomplete="email" inputmode="email" required maxlength="320" placeholder="you@gmail.com" aria-describedby="beta-status">
+        <label class="check"><input type="checkbox" id="beta-consent" required><span>You may use my email for the beta, as the <a href="/privacy/">privacy policy</a> says.</span></label>
+        <button class="button" type="submit" disabled>Ask for a place</button>
+        <p id="beta-status" role="status" aria-live="polite"></p>
+        <noscript><p>This form needs JavaScript. You can write to <a href="mailto:contact@flutterclaw.ai">contact@flutterclaw.ai</a> instead.</p></noscript>
+      </form>
+      <p>Once you have a place, <a href="https://play.google.com/apps/testing/ai.flutterclaw.flutterclaw">open the test on Google Play</a> with the same account.</p>
+      <p>There is also an <a href="https://github.com/flutterclaw/flutterclaw/releases/tag/v2.0.0-beta.1">APK on GitHub</a>. It cannot update version 1 or the app from Google Play, and Google Play cannot update it, so read the warning there first.</p>
+    </section>
+    <section data-when="android live">
+      <h2>Android</h2>
+      <p>FlutterClaw is on Google Play.</p>
+      <a class="button" href="/#get">Get the app</a>
+    </section>
+
+    <section data-when="review android" id="iphone">
+      <h2>iPhone</h2>
+      <!-- When the public link of TestFlight takes testers again, put a button here:
+           <a class="button" href="https://testflight.apple.com/join/C7JbGgdt">Open TestFlight</a> -->
+      <p>The test on TestFlight takes no new testers at the moment. Version 2 is in review at the App Store.</p>
+      <p>Already a tester? <a href="https://testflight.apple.com/join/C7JbGgdt">Open TestFlight</a></p>
+    </section>
+    <section data-when="ios live">
+      <h2>iPhone</h2>
+      <p>FlutterClaw is on the App Store.</p>
+      <a class="button" href="/#get">Get the app</a>
+    </section>
+  </main>
+  <footer class="foot">
+    <nav aria-label="More">
+      <a href="https://github.com/flutterclaw/flutterclaw">GitHub</a>
+      <a href="https://github.com/flutterclaw/flutterclaw/blob/master/CHANGELOG.md">What’s new</a>
+      <a href="https://github.com/flutterclaw/flutterclaw/blob/master/docs/connect.md">Connect a client</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="mailto:contact@flutterclaw.ai">Contact</a>
+    </nav>
+    <p>Open source under the MIT license. An independent project, not affiliated with Hermes Agent or OpenClaw.</p>
+  </footer>
+  <script src="/stores.js"></script>
+  <script src="/site.js?v=1"></script>
+  <script src="/beta/form.js?v=1"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-analytics-compat.js"></script>
+  <script src="/analytics.js?v=1"></script>
+</body>
+</html>
