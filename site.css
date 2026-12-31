@@ -196,7 +196,7 @@ h2 { font-size: clamp(min(2.6rem, 13vw), 6.2vw, 5.5rem); }
   position: relative;
   max-width: 1000px;
   aspect-ratio: 1000 / 520;
-  margin: clamp(40px, 6vw, 72px) auto;
+  margin: clamp(76px, 9vw, 112px) auto clamp(40px, 6vw, 72px);
 }
 .lines { position: absolute; inset: 0; width: 100%; height: 100%; }
 .lines path { fill: none; stroke: #9476ff; stroke-opacity: 0.42; stroke-width: 1.5; }
@@ -217,21 +217,21 @@ h2 { font-size: clamp(min(2.6rem, 13vw), 6.2vw, 5.5rem); }
 .stars li svg { flex: none; width: 20px; height: 20px; fill: #c9c4ff; }
 .left li { right: 79.5%; }
 .right li { left: 77.5%; }
-.left li:nth-child(1) { top: 7.7%; }
-.left li:nth-child(2) { top: 28.85%; }
-.left li:nth-child(3) { top: 50%; }
-.left li:nth-child(4) { top: 71.15%; }
-.left li:nth-child(5) { top: 92.3%; }
-.right li:nth-child(1) { top: 18.27%; }
-.right li:nth-child(2) { top: 39.42%; }
-.right li:nth-child(3) { top: 60.58%; }
-.right li:nth-child(4) { top: 81.73%; }
+.stars li:nth-child(1) { top: 7.7%; }
+.stars li:nth-child(2) { top: 28.85%; }
+.stars li:nth-child(3) { top: 50%; }
+.stars li:nth-child(4) { top: 71.15%; }
+.stars li:nth-child(5) { top: 92.3%; }
 .center { position: absolute; top: 50%; left: 50%; width: 17%; transform: translate(-50%, -50%); }
 .center .orb { width: 100%; box-shadow: 0 0 70px 10px rgb(148 118 255 / 0.42); }
-.center p { position: absolute; inset: 100% 0 auto; margin-top: 18px; font-weight: 560; }
+.center p { position: absolute; inset: 100% -40px auto; margin-top: 18px; font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+.center small { display: block; color: var(--soft); font-size: 1rem; font-weight: 400; }
+.side { position: absolute; bottom: calc(100% + 6px); right: 79.5%; padding-right: 19px; color: var(--soft); white-space: nowrap; }
+.other { right: auto; left: 77.5%; padding: 0 0 0 19px; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 6vw, 80px); max-width: 900px; margin: 0 auto; text-align: left; color: var(--soft); }
 .pair strong { display: block; color: #f4f2ff; font-weight: 600; }
 
+.also h2 { font-size: clamp(min(2rem, 10vw), 3.6vw, 3.25rem); letter-spacing: -0.035em; line-height: 1.05; }
 .between a { color: #f4f2ff; white-space: nowrap; }
 
 /* The next morning is close: light behind the horizon. */
@@ -314,7 +314,7 @@ form .check input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; acce
 
 @media (min-width: 821px) and (max-width: 1000px) {
   .stars li { padding: 10px 15px; font-size: 1rem; }
-  .right li { left: 74%; }
+  .right li, .other { left: 74%; }
 }
 
 /* In em, so that very large text gets the simple layout as well. */
@@ -327,8 +327,9 @@ form .check input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; acce
   .lines { display: none; }
   .stars ul { position: static; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
   .stars li { position: static; transform: none; white-space: normal; }
-  .center { position: static; order: -1; width: 150px; transform: none; }
-  .center p { position: static; }
+  .center { position: static; width: 150px; transform: none; margin: 14px 0; }
+  .center p { position: static; margin-inline: -40px; }
+  .side { position: static; padding: 0; margin-bottom: -20px; }
   .pair { grid-template-columns: 1fr; text-align: center; }
 }
 
